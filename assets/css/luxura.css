@@ -1,0 +1,188 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #333;
+  scroll-behavior: smooth;
+}
+/* Navbar */
+.navbar {
+  background-color: #1a1a1a;
+}
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #fff !important;
+}
+.nav-link {
+  color: #fff !important;
+}
+.nav-link:hover {
+  color: #d4af37 !important;
+}
+/* Hero */
+.hero {
+  background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.5);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s ease;
+}
+.hero-content.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+.hero p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+.btn-gold {
+  background-color: #d4af37;
+  color: #1a1a1a;
+  border: none;
+}
+.btn-gold:hover {
+  background-color: #b5942d;
+  color: #fff;
+}
+/* Sticky Booking Button */
+.book-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 50px;
+  z-index: 999;
+  padding: 15px 25px;
+  background-color: #d4af37;
+  color: #1a1a1a;
+  font-weight: bold;
+  border-radius: 50px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  cursor: pointer;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+.book-btn:hover {
+  background-color: #b5942d;
+  color: #fff;
+  transform: scale(1.1);
+}
+/* About Section */
+#about {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+#about.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* Menu Section */
+.menu-item {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+.menu-item.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.menu-item img {
+  border-radius: 10px;
+  transition: transform 0.5s, filter 0.5s;
+}
+.menu-item img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+.menu-item h5 {
+  margin-top: 10px;
+  font-weight: bold;
+}
+.menu-item p {
+  font-size: 0.9rem;
+  color: #555;
+}
+/* Lightbox */
+.lightbox {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s;
+  z-index: 1000;
+}
+.lightbox.show {
+  opacity: 1;
+  visibility: visible;
+}
+.lightbox img {
+  max-width: 90%;
+  max-height: 80%;
+  border-radius: 10px;
+}
+/* Testimonials */
+.testimonial {
+  background-color: #f8f8f8;
+  padding: 50px 0;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+.testimonial.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.testimonial .card {
+  border: none;
+  background: none;
+  text-align: center;
+}
+.testimonial .card img {
+  border-radius: 50%;
+  width: 80px;
+  margin-bottom: 20px;
+}
+/* Footer */
+footer {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 30px 0;
+}
+footer a {
+  color: #d4af37;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
